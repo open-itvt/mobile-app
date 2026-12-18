@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wake_channel">Aufwecken per Cast</string>
+    <string name="wake_ready">Bereit für Cast vom Handy</string>
+</resources>

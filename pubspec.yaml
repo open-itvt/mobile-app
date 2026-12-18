@@ -1,0 +1,55 @@
+name: itvt_dev
+description: "iTVT App"
+publish_to: 'none'
+
+version: 3.6.1+4
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+  url_launcher: ^6.3.2
+  webview_flutter: ^4.14.0
+  http: ^1.6.0
+  intl: ^0.20.3
+  share_plus: ^12.0.1
+  flutter_email_sender: ^8.0.0
+  floating: ^6.0.0
+  flutter_chrome_cast: ^1.2.9
+  dlna_dart: ^0.1.1
+  android_intent_plus: ^5.0.2
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  device_info_plus: ^11.1.0
+  media_cast_dlna: ^0.2.0
+  video_player: ^2.9.2
+  media_kit: ^1.1.10
+  media_kit_video: ^1.2.4
+  media_kit_libs_android_video: ^1.0.8
+  web_socket_channel: ^3.0.0
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  shared_preferences: ^2.5.1
+  network_info_plus: ^6.1.4
+  qr_flutter: ^4.1.0
+  path_provider: ^2.1.6
+  webview_flutter_android: ^4.12.0
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  logging: ^1.3.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  default-flavor: mobile
+  assets:
+    - assets/intro_apptv.mp3
+    - assets/certs/cacert.pem

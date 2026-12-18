@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Play button over "ITVT", drawn as paths so it stays sharp at any size; kept inside the round mask. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineJoin="round"
+        android:pathData="M47.2,36.4 L62,44.2 L47.2,52 Z" />
+    <group android:pivotX="53.9" android:pivotY="69.9" android:scaleX="0.85" android:scaleY="0.85">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34.2,63.4 h3.6 v3 h-3.6 Z M34.2,67.5 h3.6 v8.9 h-3.6 Z M39.3,63.6 h10.4 v3.1 h-3.4 v9.7 h-3.6 v-9.7 h-3.4 Z M50.3,63.6 h3.9 l2.25,8.5 2.25,-8.5 h3.9 l-4.2,12.8 h-3.9 Z M63.2,63.6 h10.4 v3.1 h-3.4 v9.7 h-3.6 v-9.7 h-3.4 Z" />
+    </group>
+</vector>

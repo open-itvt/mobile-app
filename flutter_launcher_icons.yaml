@@ -1,0 +1,16 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "icon/app_icon.png"
+  
+  # Disabling adaptive for a moment to fix the RangeError
+  # adaptive_icon_background: "#000000"
+  # adaptive_icon_foreground: "icon/app_icon.png"
+  
+  remove_alpha_ios: true
+  web:
+    generate: false
+  windows:
+    generate: false
+  macos:
+    generate: false
